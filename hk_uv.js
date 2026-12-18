@@ -4,12 +4,12 @@
  * Actions ingests it. The page shows the record time and the averaging
  * basis, and falls back to rhrread's hourly mean if this copy ages out. */
 const HK_UV = {
-  "generatedAt": "2026-12-17T23:51:09+00:00",
-  "recordTime": "2026-12-18T07:45:00+08:00",
-  "value": 0,
+  "generatedAt": "2026-12-18T02:31:59+00:00",
+  "recordTime": "2026-12-18T10:15:00+08:00",
+  "value": 1,
   "desc": "Low",
   "station": "King's Park",
   "basis": "15-minute mean",
   "source": "HKO open data latest_15min_uvindex.csv (CORS-locked; ingested every 15 min by GitHub Actions, 07:00-18:00 HKT)",
-  "curve": [["07:00",0],["07:15",0],["07:30",0],["07:45",0]]
+  "curve": [["07:00",0],["07:15",0],["07:30",0],["07:45",0],["08:00",0.1],["08:15",0.2],["08:30",0.2],["08:45",0.3],["09:00",0.4],["09:15",0.6],["09:30",0.7],["09:45",1],["10:00",1],["10:15",1]]
 };
