@@ -2,8 +2,8 @@
  * EPD publishes AQHI hourly; this file is refreshed hourly by Actions.
  * The page shows recordTime so any staleness is visible, never hidden. */
 const HK_AQHI = {
-  "generatedAt": "2026-12-21T09:23:08+00:00",
-  "recordTime": "Mon, 21 Dec 2026 16:30",
+  "generatedAt": "2026-12-21T17:50:52+00:00",
+  "recordTime": "Tue, 22 Dec 2026 01:30",
   "source": "EPD aqhi.gov.hk RSS (CORS-locked; ingested hourly by GitHub Actions)",
   "stations": [
     {
@@ -21,8 +21,8 @@ const HK_AQHI = {
     {
       "name": "Eastern",
       "type": "general",
-      "aqhi": "4",
-      "risk": "Moderate"
+      "aqhi": "3",
+      "risk": "Low"
     },
     {
       "name": "Kwun Tong",
@@ -51,32 +51,32 @@ const HK_AQHI = {
     {
       "name": "Tseung Kwan O",
       "type": "general",
-      "aqhi": "4",
-      "risk": "Moderate"
+      "aqhi": "3",
+      "risk": "Low"
     },
     {
       "name": "Yuen Long",
-      "type": "general",
-      "aqhi": "4",
-      "risk": "Moderate"
-    },
-    {
-      "name": "Tuen Mun",
-      "type": "general",
-      "aqhi": "4",
-      "risk": "Moderate"
-    },
-    {
-      "name": "Tung Chung",
       "type": "general",
       "aqhi": "3",
       "risk": "Low"
     },
     {
+      "name": "Tuen Mun",
+      "type": "general",
+      "aqhi": "3",
+      "risk": "Low"
+    },
+    {
+      "name": "Tung Chung",
+      "type": "general",
+      "aqhi": "2",
+      "risk": "Low"
+    },
+    {
       "name": "Tai Po",
       "type": "general",
-      "aqhi": "4",
-      "risk": "Moderate"
+      "aqhi": "3",
+      "risk": "Low"
     },
     {
       "name": "Sha Tin",
@@ -87,26 +87,26 @@ const HK_AQHI = {
     {
       "name": "North",
       "type": "general",
-      "aqhi": "4",
-      "risk": "Moderate"
+      "aqhi": "3",
+      "risk": "Low"
     },
     {
       "name": "Tap Mun",
       "type": "general",
-      "aqhi": "3",
+      "aqhi": "2",
       "risk": "Low"
     },
     {
       "name": "Causeway Bay",
       "type": "roadside",
-      "aqhi": "4",
-      "risk": "Moderate"
+      "aqhi": "3",
+      "risk": "Low"
     },
     {
       "name": "Central",
       "type": "roadside",
-      "aqhi": "4",
-      "risk": "Moderate"
+      "aqhi": "3",
+      "risk": "Low"
     },
     {
       "name": "Mong Kok",
