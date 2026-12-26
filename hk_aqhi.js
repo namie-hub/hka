@@ -2,8 +2,8 @@
  * EPD publishes AQHI hourly; this file is refreshed hourly by Actions.
  * The page shows recordTime so any staleness is visible, never hidden. */
 const HK_AQHI = {
-  "generatedAt": "2026-12-26T01:43:10+00:00",
-  "recordTime": "Sat, 26 Dec 2026 09:30",
+  "generatedAt": "2026-12-26T03:11:57+00:00",
+  "recordTime": "Sat, 26 Dec 2026 10:30",
   "source": "EPD aqhi.gov.hk RSS (CORS-locked; ingested hourly by GitHub Actions)",
   "stations": [
     {
